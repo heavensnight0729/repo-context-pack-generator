@@ -1,0 +1,24 @@
+{
+  "name": "repo-context-pack-generator",
+  "version": "0.1.0",
+  "description": "Dependency-free CLI that generates AI coding context packs from local repository structure.",
+  "type": "module",
+  "bin": {
+    "repo-context-pack-generator": "src/repo-context-pack-generator/cli.js"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1"
+  },
+  "keywords": [
+    "ai",
+    "codex",
+    "claude-code",
+    "agents",
+    "repository-analysis",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
